@@ -1,0 +1,1 @@
+Images, icons and branding assets.

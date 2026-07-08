@@ -1,0 +1,1 @@
+Flutter application for Nexora AI.
