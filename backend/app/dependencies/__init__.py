@@ -1,0 +1,1 @@
+"""Common endpoint dependencies package."""

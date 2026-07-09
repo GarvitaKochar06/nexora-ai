@@ -6,3 +6,7 @@ venv/
 .vscode/settings.json
 build/
 .dart_tool/
+backend/venv/
+__pycache__/
+*.pyc
+.env
